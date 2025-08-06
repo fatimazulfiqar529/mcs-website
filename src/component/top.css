@@ -1,0 +1,65 @@
+.top{
+    background-color: whitesmoke;
+   
+}
+#zuha{
+    background-image: url("../assests/images/zuha.png");
+  background-repeat: no-repeat;
+width: 50%; 
+}
+#FATIMA{
+    font-weight: 800;
+    color:white;
+    font-size: large;
+    padding-top: 170px;
+
+}
+
+#multi{
+  font-weight: normal;
+  animation: vary 3s infinite linear;
+}
+@keyframes vary {
+    0% {color:red};
+    14%{color:tan};
+    25% {color:green};
+     28%  { color: yellow; }
+    50% {color:black};
+     71%  { color: indigo; }
+    100%{
+        color: teal
+    };
+}
+#bench{
+        background-image: url("../assests/images/bench.png");
+  background-repeat: no-repeat;
+width: 50%; 
+}
+#news{
+    color:black;
+    font-size: bold;
+    background-color: orange;
+    border: 2px orange solid;
+    border-radius: 5px;
+        width: 130px;
+        height: 50px;
+
+}
+#news:hover{
+    color:black;
+        font-size: bold;
+ width: 130px;
+        height: 50px;
+    background-color: white;
+    border: 2px orange solid;
+    border-radius: 5px;
+}
+#key{
+    font-weight: 800;
+    color:black;
+    font-size: large;
+    padding-top: 170px;
+
+}
+
+

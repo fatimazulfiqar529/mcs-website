@@ -1,0 +1,94 @@
+#image{
+width: 90px;
+height: 90px;
+border-radius: 50%;
+}
+#line{
+  width: 3px;   
+  height: 80px;           
+}
+
+
+.nav-link{
+    color: white;
+}
+#head{
+    color:black;
+    font-weight:600;
+    font-family: 'Poppins';
+    font-size: large;
+}
+#Nust{
+    font-weight: 900;
+    font-family: 'Poppins';
+color: black;
+}
+#btn{
+     border: 2px white solid;
+     border-radius: 5px;
+     background-color: white;
+}
+#input{
+    border: 2px white solid;
+}
+#butt{
+    color:black;
+    background-color: orange;
+       border: 1px orange solid;
+       font-size: medium;
+}
+#drop{
+    color:gray;
+    background-color: white;
+    border: 2px white solid;
+    width: 200px;
+    text-align: start;
+    
+}
+
+.dropdown-item{
+ color:gray;
+    background-color: white;
+    border: 2px white solid;
+}
+#share{
+    color: white;
+    font-size: 19px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+#but{
+    background-color: orange;
+     height: 50px;
+    width: 50px;
+    border: 1px orange solid;
+    border-radius: 50%;
+}
+#face{
+ height: 50px;
+    width: 50px;
+    background-color: blue;
+    border-radius: 50%;
+}
+#linkden{
+ height: 50px;
+    width: 50px;
+    background-color: blue;
+    border-radius: 50%;
+}#twitter{
+ height: 50px;
+    width: 50px;
+    background-color: blue;
+    border-radius: 50%;
+}#insta{
+ height: 50px;
+    width: 50px;
+    background-color: blue;
+    border-radius: 50%;
+}
+.dropdown-menu{
+    background-color: transparent;
+    border: 2px transparent solid;
+}
+

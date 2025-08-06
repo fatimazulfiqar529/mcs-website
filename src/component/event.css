@@ -1,0 +1,34 @@
+.event{
+    background-color: whites;
+   
+}
+#balo{
+    background-image: url("../assests/images/bol.png");
+  background-repeat: no-repeat;
+width:100%;
+height: 100%;
+}
+#room{
+    font-weight: 800;
+    color:white;
+    font-size: large;
+    padding-top: 250px;
+
+}
+#ration{
+        background-image: url("../assests/images/ra.png");
+  background-repeat: no-repeat;
+width: 100%; 
+height: 100%;
+}
+#anchor{
+    color:#0E5D9F;
+    font-size: bold;
+    font-weight: 700;
+}
+#anchor:hover{
+    color:orange;
+    font-size: bold;
+    font-weight: 700;
+    text-decoration: underline;
+}

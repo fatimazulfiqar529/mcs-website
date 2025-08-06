@@ -1,0 +1,24 @@
+#fact{
+    color: black;
+    font-size: xx-larger;
+    font-weight: 900;
+    font-family: 'Poppins';
+}
+#horizontal{
+   display: inline-block;
+   background-color: black;
+   width: 110%;
+   height: 1px;
+
+}
+#figure{
+    color:black;
+    font-weight: 800;
+      font-size: 20px;
+    font-family: 'Arial';
+}
+#bold{
+    font-size: 23px;
+    font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
+}

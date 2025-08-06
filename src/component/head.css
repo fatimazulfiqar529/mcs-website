@@ -1,0 +1,16 @@
+.head{
+    background-color: #0E5D9F;
+    color:white;
+   
+}
+.card{
+border: 2px white solid;
+width: 50%;
+}
+.name{
+    background-color: white;
+    color:#2A7DB1;
+}
+#email{
+    font-weight: 500;
+}
